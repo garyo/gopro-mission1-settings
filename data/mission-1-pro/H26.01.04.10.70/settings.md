@@ -10,7 +10,7 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 3 | frames_per_second | spec | Mode Settings | 19, 20, 18, NUM_400_0, NUM_240_0, NUM_200_0, NUM_120_0, NUM_100_0, NUM_60_0, NUM_50_0, NUM_30_0, NUM_25_0, NUM_24_0 |  |
 | 5 | video_timelapse_rate | spec | Capture | NUM_60_MINUTES, NUM_30_MINUTES, NUM_5_MINUTES, NUM_2_MINUTES, NUM_60_SECONDS, NUM_30_SECONDS, 14, 13, NUM_10_SECONDS, NUM_5_SECONDS, 12, NUM_3_SECONDS, NUM_2_SECONDS, NUM_1_SECOND, NUM_0_5_SECONDS, 15 |  |
 | 6 |  |  | Capture | MAX, 4, 3, 2, 1 |  |
-| 13 |  |  | Image, Live Stream Settings | 0, 3, 1, 4, 2, 7, 8, 9, 101, 102, 103, 104, 105, 106, 107 |  |
+| 13 | iso_max? | inferred | Image, Live Stream Settings | 0, 3, 1, 4, 2, 7, 8, 9, 101, 102, 1600, 104, 105, 106, 107 | a clip recorded with 103 has PIMX=1600 (and PIMN=25, ISO mode RANGE); locked by #267 |
 | 41 | video_resolution | camera |  | 9, 12 |  |
 | 42 |  |  |  | 8 |  |
 | 43 | webcam_digital_lenses | spec | Live Stream Settings | SUPERVIEW, WIDE, LINEAR, NARROW |  |
@@ -28,10 +28,10 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 108 | video_aspect_ratio | spec | Mode Settings | NUM_4_3, NUM_9_16, NUM_16_9 |  |
 | 111 | lapse_speed? | inferred | Capture | 1, 0, 9, 8, 7, 10 | every value blacklisted in all modes except Motion/lapse (gpControl filters); 0 in photo/night presets, 10 elsewhere |
 | 112 | exposure_region? | inferred | Dashboard | 101, 104, 102, 103, 100 | changing it moves liveview statuses exposure_select_x/y (66/67); mirrored by #209 on the other dashboard |
-| 115 |  |  | Image, Live Stream Settings | 3, 7, 2, 12, 11, 0, 4, 5, 10, 9, 8 |  |
-| 116 | color_profile? | inferred | Image, Live Stream Settings | 102, 101, 2, 1, 100 | 101 in exactly the presets named 'Log' (and DIVE/Timelapse), 2 elsewhere; locked by #263; locked with sharpness in night modes |
-| 117 | sharpness? | inferred | Image, Live Stream Settings | HIGH, MEDIUM, LOW | options share the camera's HIGH/MEDIUM/LOW strings; locked by #265; locked with color in night modes |
-| 118 | ev_compensation? | inferred | Image, Live Stream Settings | 8, 7, 6, 5, 4, 3, 2, 1, 0 | 9-step slider in the Image and Live Stream menus; locked by #262; blacklisted with RAW photo output |
+| 115 | white_balance? | inferred | Image, Live Stream Settings | 3, 7, 5500K, 12, 11, 0, 4, 5, 10, 9, 8 | a clip recorded with 2 has PTWB=5500K; 11 options (auto plus fixed temperatures); locked by #264 |
+| 116 | color_profile | inferred | Image, Live Stream Settings | 102, GP-Log2, 2, 1, 100 | a clip recorded with 101 has PTCL=GPLOG2 in its metadata; 101 in exactly the presets set up for Log; locked by #263 |
+| 117 | sharpness | inferred | Image, Live Stream Settings | HIGH, MEDIUM, LOW | a clip recorded with 2 (camera string LOW) has PTSH=LOW; locked by #265; locked with color in night modes |
+| 118 | ev_compensation | inferred | Image, Live Stream Settings | 8, 7, 6, 5, 0.0, 3, 2, 1, 0 | 9-step slider; a clip recorded with 4, the middle step, has PTEV=0.0; locked by #262 |
 | 121 | video_lens | spec | Image | SUPERVIEW, WIDE, LINEAR, LINEAR_HORIZON_LOCK |  |
 | 122 | photo_lens | spec | Image | WIDE, LINEAR |  |
 | 123 | time_lapse_digital_lenses | spec | Image | WIDE, LINEAR |  |
@@ -63,7 +63,7 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 183 | bit_depth | spec | Image | NUM_8_BIT, NUM_10_BIT |  |
 | 189 | max_lens_mod | spec | General | 11, ND_32, ND_16, ND_8, STANDARD_LENS, AUTO_DETECT |  |
 | 192 | multi_shot_aspect_ratio | spec | Mode Settings | NUM_16_9, NUM_4_3 |  |
-| 198 |  |  | Image | HIGH, MEDIUM, LOW |  |
+| 198 | noise_reduction? | inferred | Image | HIGH, MEDIUM, LOW | a clip recorded with 0 (camera string LOW) has DNSC=LOW; every value blacklisted in Low Light mode; locked by #266 |
 | 199 |  |  | Image | 1, OFF |  |
 | 200 |  |  | Capture | OFF, 1, 2, 3, 4 |  |
 | 202 |  |  |  | OFF, 1 |  |
@@ -93,10 +93,10 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 261 | lock_video_bit_rate | inferred |  | OFF, 1 | when 1, locks #182 |
 | 262 | lock_ev_compensation | inferred |  | OFF, 1 | when 1, locks #118 |
 | 263 | lock_color_profile | inferred |  | OFF, 1 | when 1, locks #116 |
-| 264 | lock_115 | inferred |  | OFF, 1 | when 1, locks #115 |
+| 264 | lock_white_balance? | inferred |  | OFF, 1 | when 1, locks #115 |
 | 265 | lock_sharpness | inferred |  | OFF, 1 | when 1, locks #117 |
-| 266 | lock_198 | inferred |  | OFF, 1 | when 1, locks #198 |
-| 267 | lock_13 | inferred |  | OFF, 1 | when 1, locks #13 |
+| 266 | lock_noise_reduction? | inferred |  | OFF, 1 | when 1, locks #198 |
+| 267 | lock_iso_max? | inferred |  | OFF, 1 | when 1, locks #13 |
 | 268 | lock_218 | inferred |  | OFF, 1 | when 1, locks #218 |
 | 269 | lock_199 | inferred |  | OFF, 1 | when 1, locks #199 |
 | 270 | lock_214 | inferred |  | OFF, 1 | when 1, locks #214 (Audio menu) |

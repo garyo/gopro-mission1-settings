@@ -3,7 +3,7 @@
 Unofficial notes and tools for controlling a **GoPro Mission 1 Pro** over USB with the
 [Open GoPro](https://gopro.github.io/OpenGoPro/) HTTP API, and for working out what its
 settings are. GoPro's published spec and SDK name only 28 of the 110 settings this camera
-reports; this repository names 33 more and records the evidence for each.
+reports; this repository names 36 more and records the evidence for each.
 
 Tested with firmware `H26.01.04.10.70` (GoPro Labs). Other firmware or models may differ:
 dumps from other cameras are welcome (see [Contributing](#contributing)).
@@ -80,13 +80,14 @@ Notable results:
 | 260–271 | Lock flags, one per image/audio setting | `filters`: each, when 1, locks one setting (below) |
 | 112 | Exposure region | changing it moves the `exposure_select_x/y` statuses |
 | 111 | Lapse speed | every value is blacklisted in all modes except Motion |
+| 13, 115–118, 198 | Image settings: ISO max?, white balance?, color profile, sharpness, EV, noise reduction? | values match the settings a recorded clip reports (below) |
 | 276–281, 288–290 | Per-audio-track settings, three of each | locked according to statuses 124–126 (`audio_track_primary/secondary/tertiary`) |
 
 Lock flags and the setting each locks:
 
 | Flag | 260 | 261 | 262 | 263 | 264 | 265 | 266 | 267 | 268 | 269 | 270 | 271 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Locks | 183 bit depth | 182 bit rate | 118 EV? | 116 color? | 115 | 117 sharpness? | 198 | 13 | 218 | 199 | 214 | 203 |
+| Locks | 183 bit depth | 182 bit rate | 118 EV | 116 color | 115 white balance? | 117 sharpness | 198 noise reduction? | 13 ISO max? | 218 | 199 | 214 | 203 |
 
 Setting any of these on one preset changed it on most presets and reset the locked
 settings to their defaults.
@@ -101,9 +102,40 @@ Other structure:
   may have been the auto power-off (see keep-alive above) rather than #256; `probe.py`
   skips it either way.
 
-Still unknown: 49 settings, including most of the Image menu's numbered settings (#13,
-#115, #198, #199, #218, #256, #258, #259). If you know what one is, please open an issue
-or a pull request against `inferred_names.json`.
+### What a recorded clip says
+
+A clip's MP4 header holds a GPMF "Global Settings" block with the capture settings as
+plain-text values. Recording one clip in a known preset and matching these against the
+preset's settings named several Image-menu settings:
+
+| Clip key | Value in the test clip | Setting and its value in the preset |
+|---|---|---|
+| `PTCL` | `GPLOG2` | #116 color profile = 101 |
+| `PTWB` | `5500K` | #115 white balance? = 2 |
+| `PTSH` | `LOW` | #117 sharpness = 2 (camera string "LOW") |
+| `PTEV` | `0.0` | #118 EV compensation = 4 (middle of 9 steps) |
+| `PIMX`, `PIMN`, `PIMD` | `1600`, `25`, `RANGE` | #13 ISO max? = 103 |
+| `DNSC` | `LOW` | #198 noise reduction? = 0 (camera string "LOW") |
+| `BITR` | `MAX` | #182 video bit rate = MAX |
+| `VFOV` | `L` | #121 video lens = LINEAR |
+| `EISE`, `EISA` | `Y`, `HS EIS` | #135 HyperSmooth = LOW |
+| `DUST` | `NO_LIMIT` | #156 video duration = NO_LIMIT |
+
+Other keys whose settings aren't identified yet: `IMGT` (`BALANCED`), `MBLR` (`ADAPTIVE`),
+`EXMD` (`AUTO`), `PWPR` (`PERFORMANCE`), `HDRT`, `HSGT`, `LMOD`, `MMOD`, `AUDO`, `AUDT`,
+`AUPT`, `APTO`, `AUBT`. Each test clip recorded with a different value of an unknown
+setting can pin down one more.
+
+**Log footage is tagged as Rec.709.** In the clip above, recorded in GP-Log2, the HEVC
+stream's own color metadata (VUI) says BT.709 primaries, transfer and matrix, full range;
+the MP4 has no `colr` box. Editors that trust the tags treat the footage as Rec.709:
+DaVinci Resolve 21 set the clip's input color space to "Rec.709 (Scene)". Resolve 21 has a
+"GoPro GP-Log2" input color space; set it by hand (or as the project default for an
+all-Log project).
+
+Still unknown: 46 settings, including several in the Image menu (#199, #218, #256, #258,
+#259). If you know what one is, please open an issue or a pull request against
+`inferred_names.json`.
 
 ## Tools
 
@@ -131,6 +163,10 @@ preset names, put replacements in `redact.local.json` (git-ignored):
 ```json
 {"My Initials ": "Custom "}
 ```
+
+Recorded clips are another matter: their metadata includes the camera's serial number,
+the name of the preset they were recorded in, and the time zone. Don't publish raw clips
+if that matters to you.
 
 ## Contributing
 
