@@ -105,10 +105,15 @@ Other structure:
 - The shutter (#145) can only be set when exposure mode (#258) is Manual or Range. Its
   options differ: fixed speeds in Manual, ranges such as 102 "1/120-1/7680" in Range.
 - 10-bit (#183 = 2) isn't available at 1080p (#2 = 9 or 110) or at resolution #44 for any
-  common frame rate, so neither is GP-Log2. 240 fps exists only at #44, so 240 fps
+  common frame rate, so neither is GP-Log2. #44 is 1440p 4:3 (Labs `r14`). 240 fps exists
+  only at #44, so 240 fps
   footage is always 8-bit and never Log. 4K 4:3 (#2 = 112) refused 240 and 200 fps but
   took 120 fps with 10-bit GP-Log2.
-- Low Light mode blacklists Manual and Range ISO, but not GP-Log2 or the Max bit rate.
+- Low Light mode accepts GP-Log2, 10-bit, the Max bit rate, Linear lens, EV and sharpness,
+  but at 30 fps only 4K 16:9 (not 4:3); ISO is always Auto and noise reduction is fixed.
+- GoPro Labs QR codes that create a preset (`$PRES="icon,name"`) should repeat the mode
+  command after the name, as in `mV$PRES="14,DIVE"mVr4T...`. A Low Light code without the
+  repeat (`mVN$PRES="..."r4T...`) created the preset but left its settings at the defaults.
 
 ### What a recorded clip says
 
