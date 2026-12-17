@@ -102,7 +102,13 @@ Other structure:
 - Low Light mode blacklists every value of #198 and #266, so the camera sets them itself.
 - Turning on HDR video (#199) forces the color profile to Natural; 8-bit (#183) does too,
   so Log needs 10-bit.
-- The shutter (#145) can only be set when exposure mode (#258) is Manual or Range.
+- The shutter (#145) can only be set when exposure mode (#258) is Manual or Range. Its
+  options differ: fixed speeds in Manual, ranges such as 102 "1/120-1/7680" in Range.
+- 10-bit (#183 = 2) isn't available at 1080p (#2 = 9 or 110) or at resolution #44 for any
+  common frame rate, so neither is GP-Log2. 240 fps exists only at #44, so 240 fps
+  footage is always 8-bit and never Log. 4K 4:3 (#2 = 112) refused 240 and 200 fps but
+  took 120 fps with 10-bit GP-Log2.
+- Low Light mode blacklists Manual and Range ISO, but not GP-Log2 or the Max bit rate.
 
 ### What a recorded clip says
 
