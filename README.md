@@ -169,10 +169,16 @@ on their own, or set `GOPRO_IP`.
 | `decode.py` | Dumps the camera into `data/<model>/<firmware>/` and writes `decoded.txt`, `decoded.json` and `settings.md` there. `decode.py DATA_DIR` decodes a saved dump. |
 | `capture_presets.py [OUT.json]` | Saves every preset's full settings (default: `presets_full.json` in the data directory). Switches presets, then switches back. |
 | `restore_presets.py SNAPSHOT.json [PRESET_ID ...]` | Puts presets back to a snapshot. |
+| `check_presets.py SNAPSHOT.json [PRESET_ID ...]` | Lists, by name, every setting that differs from a snapshot, and presets added or removed. Changes nothing. |
 | `probe.py` | Tries the options of settings the spec doesn't name, on the built-in VIDEO preset. Snapshots every preset first and reports any preset that changed. |
 | `clip_probe.py PRESET_ID` | For each Image and Audio setting value, records a short clip on the given preset, reads the settings in its header, and deletes it (only clips it recorded). Restores every preset afterwards. |
 | `gpmf.py` | Reads the settings block from a clip's MP4 header. |
 | `gopro.py` | The small HTTP client they share. |
+
+A change made on the camera while a preset is active is saved into that preset, and GoPro
+Labs has no way to lock one. To catch that, snapshot your presets once they're right
+(`capture_presets.py known_good.json`) and run `check_presets.py known_good.json` before a
+shoot.
 
 `probe.py` and `clip_probe.py` change camera settings. Some changes are camera-wide or can't be undone through
 the API (values the current mode blacklists), so only run it on a camera whose presets you

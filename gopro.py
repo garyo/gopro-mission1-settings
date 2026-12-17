@@ -75,6 +75,17 @@ def save_json(path: Path, obj: object) -> None:
     path.write_text(text)
 
 
+def load_presets(path: Path) -> dict[int, dict[int, int]]:
+    """Read a preset snapshot written by Camera.capture_presets() and save_json()."""
+    saved = json.loads(path.read_text())
+    return {int(p): {int(k): v for k, v in s.items()} for p, s in saved.items()}
+
+
+def preset_title(preset: dict) -> str:
+    """A preset's name as /gopro/camera/presets/get gives it: custom, else built-in."""
+    return preset["customName"] or preset["titleId"].removeprefix("PRESET_TITLE_")
+
+
 def data_dir(info: dict) -> Path:
     """data/<model>/<firmware>/ for a camera, from /gopro/camera/info."""
     model = re.sub(r"[^a-z0-9]+", "-", info["model_name"].lower()).strip("-")
@@ -176,13 +187,16 @@ class Camera:
             p += size
         raise ValueError(f"no moov box in {media_path}")
 
-    def preset_ids(self) -> list[int]:
+    def preset_titles(self) -> dict[int, str]:
         presets = self.get("/gopro/camera/presets/get")
-        return [
-            p["id"]
+        return {
+            p["id"]: preset_title(p)
             for g in presets["presetGroupArray"]
             for p in g.get("presetArray", [])
-        ]
+        }
+
+    def preset_ids(self) -> list[int]:
+        return list(self.preset_titles())
 
     def capture_presets(self) -> dict[int, dict[int, int]]:
         """Every preset's full settings. Switches presets, so call within usb_control()."""

@@ -19,7 +19,7 @@ import sys
 import time
 
 import gpmf
-from gopro import Camera, save_json
+from gopro import Camera, load_presets, save_json
 from probe import diff, sample
 
 RECORD_SECONDS = 1.5
@@ -81,10 +81,7 @@ def main() -> None:
     with cam.usb_control():
         snapshot_file = data / "presets_before_clip_probe.json"
         if snapshot_file.exists():
-            saved = json.loads(snapshot_file.read_text())
-            snapshot = {
-                int(p): {int(k): v for k, v in s.items()} for p, s in saved.items()
-            }
+            snapshot = load_presets(snapshot_file)
         else:
             snapshot = cam.capture_presets()
             save_json(snapshot_file, snapshot)

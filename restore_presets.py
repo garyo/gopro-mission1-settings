@@ -5,20 +5,16 @@ Usage: restore_presets.py SNAPSHOT.json [PRESET_ID ...]   (default: every preset
 Prints the settings that would not take their snapshot value; the active preset is restored after.
 """
 
-import json
 import sys
 from pathlib import Path
 
-from gopro import Camera
+from gopro import Camera, load_presets
 
 
 def main() -> None:
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    snapshot = {
-        int(pid): {int(k): v for k, v in settings.items()}
-        for pid, settings in json.loads(Path(sys.argv[1]).read_text()).items()
-    }
+    snapshot = load_presets(Path(sys.argv[1]))
     ids = [int(a) for a in sys.argv[2:]] or list(snapshot)
     cam = Camera()
     with cam.usb_control():

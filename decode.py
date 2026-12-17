@@ -18,7 +18,7 @@ import json
 import sys
 from pathlib import Path
 
-from gopro import REPO, Camera, save_json
+from gopro import REPO, Camera, preset_title, save_json
 
 ENUMS_FILE = REPO / "third_party" / "opengopro" / "settings.py"
 ENDPOINTS = {
@@ -187,8 +187,7 @@ def decode(data_dir: Path) -> dict:
                 {
                     "group": group["id"].removeprefix("PRESET_GROUP_ID_"),
                     "id": p["id"],
-                    "title": p["customName"]
-                    or p["titleId"].removeprefix("PRESET_TITLE_"),
+                    "title": preset_title(p),
                     "mode": p["mode"].removeprefix("FLAT_MODE_"),
                     "user_defined": p["userDefined"],
                     "modified": p["isModified"],
