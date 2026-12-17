@@ -10,7 +10,7 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 3 | frames_per_second | spec | Mode Settings | 19, 20, 18, NUM_400_0, NUM_240_0, NUM_200_0, NUM_120_0, NUM_100_0, NUM_60_0, NUM_50_0, NUM_30_0, NUM_25_0, NUM_24_0 |  |
 | 5 | video_timelapse_rate | spec | Capture | NUM_60_MINUTES, NUM_30_MINUTES, NUM_5_MINUTES, NUM_2_MINUTES, NUM_60_SECONDS, NUM_30_SECONDS, 14, 13, NUM_10_SECONDS, NUM_5_SECONDS, 12, NUM_3_SECONDS, NUM_2_SECONDS, NUM_1_SECOND, NUM_0_5_SECONDS, 15 |  |
 | 6 |  |  | Capture | MAX, 4, 3, 2, 1 |  |
-| 13 | iso_max? | inferred | Image, Live Stream Settings | 0, 3, 1, 4, 2, 7, 8, 9, 101, 102, 1600, 104, 105, 106, 107 | a clip recorded with 103 has PIMX=1600 (and PIMN=25, ISO mode RANGE); locked by #267 |
+| 13 | iso | inferred | Image, Live Stream Settings | 0, 3, 1, 4, 2, 7, 100, 9, 6400, 102, 1600, 800, 105, 200, 107 | clip keys PIMX/PIMN: values 101-107 are the maximum when #259 is Range; 0-9 are fixed ISOs when #259 is Manual (8 = 100) |
 | 41 | video_resolution | camera |  | 9, 12 |  |
 | 42 |  |  |  | 8 |  |
 | 43 | webcam_digital_lenses | spec | Live Stream Settings | SUPERVIEW, WIDE, LINEAR, NARROW |  |
@@ -24,14 +24,14 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 86 |  |  | Dashboard | 1, OFF |  |
 | 91 | led | spec | General | ALL_ON, BACK_ONLY |  |
 | 103 |  |  |  | OFF, 100 |  |
-| 105 |  |  | Capture | 2, 1, OFF |  |
+| 105 | capture_delay? | inferred | Capture | 2, 1, OFF | at 2, a stop sent 1.5 s after starting was ignored and recording ran until stopped again; Capture menu |
 | 108 | video_aspect_ratio | spec | Mode Settings | NUM_4_3, NUM_9_16, NUM_16_9 |  |
 | 111 | lapse_speed? | inferred | Capture | 1, 0, 9, 8, 7, 10 | every value blacklisted in all modes except Motion/lapse (gpControl filters); 0 in photo/night presets, 10 elsewhere |
 | 112 | exposure_region? | inferred | Dashboard | 101, 104, 102, 103, 100 | changing it moves liveview statuses exposure_select_x/y (66/67); mirrored by #209 on the other dashboard |
-| 115 | white_balance? | inferred | Image, Live Stream Settings | 3, 7, 5500K, 12, 11, 0, 4, 5, 10, 9, 8 | a clip recorded with 2 has PTWB=5500K; 11 options (auto plus fixed temperatures); locked by #264 |
-| 116 | color_profile | inferred | Image, Live Stream Settings | 102, GP-Log2, 2, 1, 100 | a clip recorded with 101 has PTCL=GPLOG2 in its metadata; 101 in exactly the presets set up for Log; locked by #263 |
-| 117 | sharpness | inferred | Image, Live Stream Settings | HIGH, MEDIUM, LOW | a clip recorded with 2 (camera string LOW) has PTSH=LOW; locked by #265; locked with color in night modes |
-| 118 | ev_compensation | inferred | Image, Live Stream Settings | 8, 7, 6, 5, 0.0, 3, 2, 1, 0 | 9-step slider; a clip recorded with 4, the middle step, has PTEV=0.0; locked by #262 |
+| 115 | white_balance | inferred | Image, Live Stream Settings | 6500K, 6000K, 5500K, 5000K, 4500K, 0, Native, 4000K, 3200K, 2800K, 8 | clip key PTWB for each value; 0 and 8 untested |
+| 116 | color_profile | inferred | Image, Live Stream Settings | Cinematic, GP-Log2, Natural, Flat, Vibrant | clip key PTCL for each value (clip_probe.json) |
+| 117 | sharpness | inferred | Image, Live Stream Settings | HIGH, MEDIUM, LOW | clip key PTSH: 0 HIGH, 1 MED, 2 LOW |
+| 118 | ev_compensation | inferred | Image, Live Stream Settings | -2.0, -1.5, -1.0, -0.5, 0.0, +0.5, +1.0, +1.5, +2.0 | clip key PTEV for each value |
 | 121 | video_lens | spec | Image | SUPERVIEW, WIDE, LINEAR, LINEAR_HORIZON_LOCK |  |
 | 122 | photo_lens | spec | Image | WIDE, LINEAR |  |
 | 123 | time_lapse_digital_lenses | spec | Image | WIDE, LINEAR |  |
@@ -43,8 +43,8 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 132 | shortcut_slot_4 | inferred | Shortcuts | OFF, 121, photo_output, photo_output, 32, video_resolution, 122, 13, 109, 116, hindsight, 21, 8, 31, star_trails_length, 102, 1, 20, scheduled_capture, 120, 112, hypersmooth, bit_depth, video_bit_rate, 119, 10, 6, 118, 11, 5, 15, 19, 38, 39, 100, 37 | as #129 |
 | 134 | anti_flicker | spec | Regional | NTSC, PAL |  |
 | 135 | hypersmooth | spec | Image | AUTO_BOOST, LOW, OFF |  |
-| 139 |  |  | Audio | OFF, 4, 5 |  |
-| 145 | video_shutter? | inferred | Image | 56, 51, 43, 55, 50, 42, 31, 30, 34, 54, 49, 41, 24, 29, 33, 53, 48, 40, 23, 28, 32, 27, 47, 39, 22, 21, 25, 20, 46, 38, 18, 17, 16, 15, 45, 37, 13, 12, 11, 10, 44, 36, 8, 7, 6, 52, 35, 5, 4, 3, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, NUM_30_SECONDS, 156, NUM_15_SECONDS, 154, 153, 152, 151, 150 | values blacklisted per anti-flicker NTSC/PAL (60 vs 50 Hz multiples); same label string as #146 |
+| 139 | raw_audio | inferred | Audio | OFF, 32-bit float, 24-bit PCM | clip keys AUPT and APTO |
+| 145 | video_shutter? | inferred | Image | 56, 51, 43, 55, 50, 42, 31, 30, 34, 54, 49, 41, 24, 29, 33, 53, 48, 40, 23, 28, 32, 27, 47, 39, 22, 21, 25, 20, 46, 38, 18, 17, 16, 15, 45, 37, 13, 12, 11, 10, 44, 36, 8, 7, 6, 52, 35, 5, 4, 3, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, NUM_30_SECONDS, 156, NUM_15_SECONDS, 154, 153, 152, 151, 150 | values blacklisted per anti-flicker NTSC/PAL (60 vs 50 Hz multiples); refused unless #258 exposure mode is Manual or Range; same label string as #146 |
 | 146 | photo_shutter? | inferred | Image | NUM_30_SECONDS, 156, NUM_15_SECONDS, 154, 153, 152, 151, 210, 211, 209, 208, 207, 5, 4, 3, 2, 1, 201, 200, 214, 213, 212 | same label string as #145; 157 (30 seconds) in the Night Effects preset |
 | 147 |  |  | Capture | 16, 13, 12, 8, 7, 4, 5, 2, 1, 0, 9 |  |
 | 153 |  |  | Shortcuts | 100, 1 |  |
@@ -63,11 +63,11 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 183 | bit_depth | spec | Image | NUM_8_BIT, NUM_10_BIT |  |
 | 189 | max_lens_mod | spec | General | 11, ND_32, ND_16, ND_8, STANDARD_LENS, AUTO_DETECT |  |
 | 192 | multi_shot_aspect_ratio | spec | Mode Settings | NUM_16_9, NUM_4_3 |  |
-| 198 | noise_reduction? | inferred | Image | HIGH, MEDIUM, LOW | a clip recorded with 0 (camera string LOW) has DNSC=LOW; every value blacklisted in Low Light mode; locked by #266 |
-| 199 |  |  | Image | 1, OFF |  |
+| 198 | noise_reduction? | inferred | Image | HIGH, MEDIUM, LOW | clip key DNSC: 0 LOW, 1 MEDIUM, 2 HIGH; every value blacklisted in Low Light mode |
+| 199 | hdr_video | inferred | Image | HLG, OFF | 1 sets clip key HDRT = DCG_HLG and forces color profile #116 to Natural |
 | 200 |  |  | Capture | OFF, 1, 2, 3, 4 |  |
 | 202 |  |  |  | OFF, 1 |  |
-| 203 |  |  | Audio | 1, STANDARD |  |
+| 203 | audio_tuning | inferred | Audio | Voice, STANDARD | clip key AUDT |
 | 205 |  |  | Dashboard | 1, OFF |  |
 | 206 |  |  | Dashboard | 1, OFF |  |
 | 208 |  |  | Dashboard | 1, OFF |  |
@@ -76,31 +76,31 @@ blank = unknown. Options are shown by name where known, otherwise by number.
 | 211 |  |  | Dashboard | 1, OFF |  |
 | 212 |  |  | Dashboard | 1, OFF |  |
 | 213 |  |  | Regional | OFF, 3 |  |
-| 214 |  |  | Audio | 2, 4, OFF |  |
+| 214 | audio_mode | inferred | Audio | Auto, Wind, OFF | clip key AUDO |
 | 216 | beep_volume | spec | Audio | HIGH, MEDIUM, LOW |  |
-| 218 |  |  | Image | 1, 103, 102, 105, 0, 101 |  |
+| 218 | motion_blur | inferred | Image | High, Medium, Low, 105, Adaptive, Reduction | clip key MBLR for each value; 105 refused |
 | 221 |  |  | Dashboard | 1, OFF |  |
 | 222 |  |  | Dashboard | 1, OFF |  |
 | 223 | setup_language | spec | Voice Control | CHINESE, ENGLISH_AUS, ENGLISH_IND, ENGLISH_UK, ENGLISH_US, FRENCH, GERMAN, ITALIAN, JAPANESE, KOREAN, PORTUGUESE, RUSSIAN, SPANISH, SPANISH_NA, SWEDISH |  |
 | 224 |  |  | Displays | 1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 |  |
 | 226 |  |  | Dashboard | OFF, 1 |  |
 | 239 | preset_mode | inferred | Mode Settings | Standard, Looping, Single, 100, Burst, Stationary, Motion, Slo-Mo, Star Trails, Light Painting, Vehicle Lights, Burst Slo-Mo, Low Light | values are gpControl mode ids (36 Low Light, 27 Slo-Mo, 12 Standard, 16 Single, 24 Motion, 29 Star Trails) and match each preset; locked for built-in and custom presets |
-| 256 |  |  | Image | 0, 1, 2, 3 |  |
-| 257 |  |  | Capture | OFF, 1 |  |
-| 258 |  |  | Image | 0, 1, 2 |  |
-| 259 |  |  | Image | 0, 1, 2 |  |
+| 256 | image_tuning | inferred | Image | Underwater, Face, Sport, Balanced | clip key IMGT for each value |
+| 257 | gfre? | inferred | Capture | OFF, 1 | 1 sets clip key GFRE = Y and narrows the field of view from about 100 to 80 degrees; Capture menu |
+| 258 | exposure_mode | inferred | Image | Auto, Manual, Range | clip key EXMD, with shutter limits EXMN/EXMX; the shutter (#145) is refused in Auto |
+| 259 | iso_mode | inferred | Image | Auto, Manual, Range | clip key PIMD; Manual sets PIMN = PIMX |
 | 260 | lock_bit_depth | inferred |  | OFF, 1 | gpControl filter: when 1, locks #183 |
 | 261 | lock_video_bit_rate | inferred |  | OFF, 1 | when 1, locks #182 |
 | 262 | lock_ev_compensation | inferred |  | OFF, 1 | when 1, locks #118 |
 | 263 | lock_color_profile | inferred |  | OFF, 1 | when 1, locks #116 |
-| 264 | lock_white_balance? | inferred |  | OFF, 1 | when 1, locks #115 |
+| 264 | lock_white_balance | inferred |  | OFF, 1 | when 1, locks #115 |
 | 265 | lock_sharpness | inferred |  | OFF, 1 | when 1, locks #117 |
 | 266 | lock_noise_reduction? | inferred |  | OFF, 1 | when 1, locks #198 |
-| 267 | lock_iso_max? | inferred |  | OFF, 1 | when 1, locks #13 |
-| 268 | lock_218 | inferred |  | OFF, 1 | when 1, locks #218 |
-| 269 | lock_199 | inferred |  | OFF, 1 | when 1, locks #199 |
-| 270 | lock_214 | inferred |  | OFF, 1 | when 1, locks #214 (Audio menu) |
-| 271 | lock_203 | inferred |  | OFF, 1 | when 1, locks #203 (Audio menu) |
+| 267 | lock_iso | inferred |  | OFF, 1 | when 1, locks #13 |
+| 268 | lock_motion_blur | inferred |  | OFF, 1 | when 1, locks #218 |
+| 269 | lock_hdr_video | inferred |  | OFF, 1 | when 1, locks #199 |
+| 270 | lock_audio_mode | inferred |  | OFF, 1 | when 1, locks #214 |
+| 271 | lock_audio_tuning | inferred |  | OFF, 1 | when 1, locks #203 |
 | 272 |  |  | Mode Settings | 17, 0 |  |
 | 273 | photo_output | camera | Mode Settings | 0, 1, 2 |  |
 | 274 |  |  |  | OFF, 1 |  |

@@ -20,9 +20,8 @@ MAX_OPTIONS = 8
 PRESET_MODE = 239  # locked for built-in presets
 WIRELESS_BAND = 178
 SHORTCUT_SLOTS = {129, 130, 131, 132}  # identified from their option strings
-SUSPECTED_SHUTDOWN = 256  # camera shut down while probing it (maybe auto power-off)
 LOCK_FLAGS = set(range(260, 272))  # setting these reset image settings in every preset
-SKIP = {PRESET_MODE, WIRELESS_BAND, SUSPECTED_SHUTDOWN} | SHORTCUT_SLOTS | LOCK_FLAGS
+SKIP = {PRESET_MODE, WIRELESS_BAND} | SHORTCUT_SLOTS | LOCK_FLAGS
 # Statuses that change on their own: remaining space and time, battery, temperature, SD size.
 NOISY_STATUSES = {"34", "35", "54", "70", "117"}
 

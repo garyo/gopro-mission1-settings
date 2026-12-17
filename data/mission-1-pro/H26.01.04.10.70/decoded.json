@@ -230,7 +230,7 @@
   },
   {
    "id": 13,
-   "name": "iso_max?",
+   "name": "iso",
    "name_source": "inferred",
    "value": 9,
    "value_name": null,
@@ -266,7 +266,7 @@
     },
     {
      "value": 8,
-     "name": null
+     "name": "100"
     },
     {
      "value": 9,
@@ -274,7 +274,7 @@
     },
     {
      "value": 101,
-     "name": null
+     "name": "6400"
     },
     {
      "value": 102,
@@ -286,7 +286,7 @@
     },
     {
      "value": 104,
-     "name": null
+     "name": "800"
     },
     {
      "value": 105,
@@ -294,7 +294,7 @@
     },
     {
      "value": 106,
-     "name": null
+     "name": "200"
     },
     {
      "value": 107,
@@ -667,8 +667,8 @@
   },
   {
    "id": 105,
-   "name": null,
-   "name_source": null,
+   "name": "capture_delay?",
+   "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
    "value_source": "camera",
@@ -787,7 +787,7 @@
   },
   {
    "id": 115,
-   "name": "white_balance?",
+   "name": "white_balance",
    "name_source": "inferred",
    "value": 0,
    "value_name": null,
@@ -799,11 +799,11 @@
    "options": [
     {
      "value": 3,
-     "name": null
+     "name": "6500K"
     },
     {
      "value": 7,
-     "name": null
+     "name": "6000K"
     },
     {
      "value": 2,
@@ -811,11 +811,11 @@
     },
     {
      "value": 12,
-     "name": null
+     "name": "5000K"
     },
     {
      "value": 11,
-     "name": null
+     "name": "4500K"
     },
     {
      "value": 0,
@@ -823,19 +823,19 @@
     },
     {
      "value": 4,
-     "name": null
+     "name": "Native"
     },
     {
      "value": 5,
-     "name": null
+     "name": "4000K"
     },
     {
      "value": 10,
-     "name": null
+     "name": "3200K"
     },
     {
      "value": 9,
-     "name": null
+     "name": "2800K"
     },
     {
      "value": 8,
@@ -848,8 +848,8 @@
    "name": "color_profile",
    "name_source": "inferred",
    "value": 2,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Natural",
+   "value_source": "inferred",
    "menu_groups": [
     "Image",
     "Live Stream Settings"
@@ -857,7 +857,7 @@
    "options": [
     {
      "value": 102,
-     "name": null
+     "name": "Cinematic"
     },
     {
      "value": 101,
@@ -865,15 +865,15 @@
     },
     {
      "value": 2,
-     "name": null
+     "name": "Natural"
     },
     {
      "value": 1,
-     "name": null
+     "name": "Flat"
     },
     {
      "value": 100,
-     "name": null
+     "name": "Vibrant"
     }
    ]
   },
@@ -917,19 +917,19 @@
    "options": [
     {
      "value": 8,
-     "name": null
+     "name": "-2.0"
     },
     {
      "value": 7,
-     "name": null
+     "name": "-1.5"
     },
     {
      "value": 6,
-     "name": null
+     "name": "-1.0"
     },
     {
      "value": 5,
-     "name": null
+     "name": "-0.5"
     },
     {
      "value": 4,
@@ -937,19 +937,19 @@
     },
     {
      "value": 3,
-     "name": null
+     "name": "+0.5"
     },
     {
      "value": 2,
-     "name": null
+     "name": "+1.0"
     },
     {
      "value": 1,
-     "name": null
+     "name": "+1.5"
     },
     {
      "value": 0,
-     "name": null
+     "name": "+2.0"
     }
    ]
   },
@@ -1746,8 +1746,8 @@
   },
   {
    "id": 139,
-   "name": null,
-   "name_source": null,
+   "name": "raw_audio",
+   "name_source": "inferred",
    "value": 3,
    "value_name": "OFF",
    "value_source": "camera",
@@ -1761,11 +1761,11 @@
     },
     {
      "value": 4,
-     "name": null
+     "name": "32-bit float"
     },
     {
      "value": 5,
-     "name": null
+     "name": "24-bit PCM"
     }
    ]
   },
@@ -2769,8 +2769,8 @@
   },
   {
    "id": 199,
-   "name": null,
-   "name_source": null,
+   "name": "hdr_video",
+   "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
    "value_source": "camera",
@@ -2780,7 +2780,7 @@
    "options": [
     {
      "value": 1,
-     "name": null
+     "name": "HLG"
     },
     {
      "value": 0,
@@ -2842,8 +2842,8 @@
   },
   {
    "id": 203,
-   "name": null,
-   "name_source": null,
+   "name": "audio_tuning",
+   "name_source": "inferred",
    "value": 0,
    "value_name": "STANDARD",
    "value_source": "camera",
@@ -2853,7 +2853,7 @@
    "options": [
     {
      "value": 1,
-     "name": null
+     "name": "Voice"
     },
     {
      "value": 0,
@@ -3051,22 +3051,22 @@
   },
   {
    "id": 214,
-   "name": null,
-   "name_source": null,
+   "name": "audio_mode",
+   "name_source": "inferred",
    "value": 2,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Auto",
+   "value_source": "inferred",
    "menu_groups": [
     "Audio"
    ],
    "options": [
     {
      "value": 2,
-     "name": null
+     "name": "Auto"
     },
     {
      "value": 4,
-     "name": null
+     "name": "Wind"
     },
     {
      "value": 0,
@@ -3101,26 +3101,26 @@
   },
   {
    "id": 218,
-   "name": null,
-   "name_source": null,
+   "name": "motion_blur",
+   "name_source": "inferred",
    "value": 0,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Adaptive",
+   "value_source": "inferred",
    "menu_groups": [
     "Image"
    ],
    "options": [
     {
      "value": 1,
-     "name": null
+     "name": "High"
     },
     {
      "value": 103,
-     "name": null
+     "name": "Medium"
     },
     {
      "value": 102,
-     "name": null
+     "name": "Low"
     },
     {
      "value": 105,
@@ -3128,11 +3128,11 @@
     },
     {
      "value": 0,
-     "name": null
+     "name": "Adaptive"
     },
     {
      "value": 101,
-     "name": null
+     "name": "Reduction"
     }
    ]
   },
@@ -3396,37 +3396,37 @@
   },
   {
    "id": 256,
-   "name": null,
-   "name_source": null,
+   "name": "image_tuning",
+   "name_source": "inferred",
    "value": 3,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Balanced",
+   "value_source": "inferred",
    "menu_groups": [
     "Image"
    ],
    "options": [
     {
      "value": 0,
-     "name": null
+     "name": "Underwater"
     },
     {
      "value": 1,
-     "name": null
+     "name": "Face"
     },
     {
      "value": 2,
-     "name": null
+     "name": "Sport"
     },
     {
      "value": 3,
-     "name": null
+     "name": "Balanced"
     }
    ]
   },
   {
    "id": 257,
-   "name": null,
-   "name_source": null,
+   "name": "gfre?",
+   "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
    "value_source": "camera",
@@ -3446,51 +3446,51 @@
   },
   {
    "id": 258,
-   "name": null,
-   "name_source": null,
+   "name": "exposure_mode",
+   "name_source": "inferred",
    "value": 0,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Auto",
+   "value_source": "inferred",
    "menu_groups": [
     "Image"
    ],
    "options": [
     {
      "value": 0,
-     "name": null
+     "name": "Auto"
     },
     {
      "value": 1,
-     "name": null
+     "name": "Manual"
     },
     {
      "value": 2,
-     "name": null
+     "name": "Range"
     }
    ]
   },
   {
    "id": 259,
-   "name": null,
-   "name_source": null,
+   "name": "iso_mode",
+   "name_source": "inferred",
    "value": 0,
-   "value_name": null,
-   "value_source": null,
+   "value_name": "Auto",
+   "value_source": "inferred",
    "menu_groups": [
     "Image"
    ],
    "options": [
     {
      "value": 0,
-     "name": null
+     "name": "Auto"
     },
     {
      "value": 1,
-     "name": null
+     "name": "Manual"
     },
     {
      "value": 2,
-     "name": null
+     "name": "Range"
     }
    ]
   },
@@ -3572,7 +3572,7 @@
   },
   {
    "id": 264,
-   "name": "lock_white_balance?",
+   "name": "lock_white_balance",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -3629,7 +3629,7 @@
   },
   {
    "id": 267,
-   "name": "lock_iso_max?",
+   "name": "lock_iso",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -3648,7 +3648,7 @@
   },
   {
    "id": 268,
-   "name": "lock_218",
+   "name": "lock_motion_blur",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -3667,7 +3667,7 @@
   },
   {
    "id": 269,
-   "name": "lock_199",
+   "name": "lock_hdr_video",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -3686,7 +3686,7 @@
   },
   {
    "id": 270,
-   "name": "lock_214",
+   "name": "lock_audio_mode",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -3705,7 +3705,7 @@
   },
   {
    "id": 271,
-   "name": "lock_203",
+   "name": "lock_audio_tuning",
    "name_source": "inferred",
    "value": 0,
    "value_name": "OFF",
@@ -4548,7 +4548,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -4660,8 +4660,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -4692,7 +4692,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -4703,8 +4703,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -4812,8 +4812,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -4980,8 +4980,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -5004,8 +5004,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -5076,11 +5076,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -5092,11 +5092,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -5148,35 +5148,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -5212,7 +5212,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5236,7 +5236,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5244,7 +5244,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5252,7 +5252,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5260,7 +5260,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5268,7 +5268,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -5445,7 +5445,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -5557,8 +5557,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -5589,7 +5589,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -5600,8 +5600,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -5709,8 +5709,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -5877,8 +5877,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -5901,8 +5901,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -5973,11 +5973,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -5989,11 +5989,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -6045,35 +6045,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -6109,7 +6109,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6133,7 +6133,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6141,7 +6141,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6149,7 +6149,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6157,7 +6157,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6165,7 +6165,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -6342,7 +6342,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -6454,8 +6454,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -6486,7 +6486,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -6497,8 +6497,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -6606,8 +6606,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -6774,8 +6774,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -6798,8 +6798,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -6870,11 +6870,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -6886,11 +6886,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -6942,35 +6942,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -7006,7 +7006,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7030,7 +7030,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7038,7 +7038,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7046,7 +7046,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7054,7 +7054,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7062,7 +7062,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7239,7 +7239,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -7351,8 +7351,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -7383,7 +7383,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -7394,8 +7394,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -7503,8 +7503,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -7671,11 +7671,11 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 1,
-     "value_name": null,
-     "value_source": null
+     "value_name": "HLG",
+     "value_source": "inferred"
     },
     {
      "id": 200,
@@ -7695,8 +7695,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -7767,11 +7767,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -7783,11 +7783,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 101,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Reduction",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -7839,35 +7839,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Sport",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -7903,7 +7903,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7927,7 +7927,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7935,7 +7935,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7943,7 +7943,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 1,
      "value_name": null,
@@ -7951,7 +7951,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -7959,7 +7959,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -8136,7 +8136,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -8248,8 +8248,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -8280,7 +8280,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -8291,8 +8291,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -8400,8 +8400,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -8568,11 +8568,11 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 1,
-     "value_name": null,
-     "value_source": null
+     "value_name": "HLG",
+     "value_source": "inferred"
     },
     {
      "id": 200,
@@ -8592,8 +8592,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -8664,11 +8664,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -8680,11 +8680,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -8736,35 +8736,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -8800,7 +8800,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -8824,7 +8824,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -8832,7 +8832,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -8840,7 +8840,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 1,
      "value_name": null,
@@ -8848,7 +8848,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -8856,7 +8856,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9033,7 +9033,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 103,
      "value_name": "1600",
@@ -9145,8 +9145,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -9177,7 +9177,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -9188,8 +9188,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -9297,8 +9297,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -9465,8 +9465,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -9489,8 +9489,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -9561,11 +9561,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -9577,11 +9577,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 101,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Reduction",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -9633,35 +9633,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Range",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -9697,7 +9697,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9721,7 +9721,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9729,7 +9729,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9737,7 +9737,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9745,7 +9745,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9753,7 +9753,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -9930,7 +9930,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 103,
      "value_name": "1600",
@@ -10042,8 +10042,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -10074,7 +10074,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -10194,8 +10194,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -10362,8 +10362,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -10386,8 +10386,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -10458,11 +10458,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -10474,11 +10474,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -10530,35 +10530,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Range",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -10594,7 +10594,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10618,7 +10618,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10626,7 +10626,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10634,7 +10634,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10642,7 +10642,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10650,7 +10650,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -10827,7 +10827,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 103,
      "value_name": "1600",
@@ -10939,8 +10939,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -10971,7 +10971,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 2,
      "value_name": "5500K",
@@ -11091,8 +11091,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -11259,8 +11259,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -11283,8 +11283,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -11355,11 +11355,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -11371,11 +11371,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -11427,35 +11427,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Range",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -11491,7 +11491,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11515,7 +11515,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11523,7 +11523,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11531,7 +11531,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11539,7 +11539,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11547,7 +11547,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -11724,7 +11724,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 103,
      "value_name": "1600",
@@ -11836,8 +11836,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -11868,7 +11868,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 2,
      "value_name": "5500K",
@@ -11988,8 +11988,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -12156,8 +12156,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -12180,8 +12180,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -12252,11 +12252,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -12268,11 +12268,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 101,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Reduction",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -12324,35 +12324,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Range",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -12388,7 +12388,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12412,7 +12412,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12420,7 +12420,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12428,7 +12428,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12436,7 +12436,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12444,7 +12444,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -12620,7 +12620,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -12732,8 +12732,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -12764,7 +12764,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -12775,8 +12775,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -12884,8 +12884,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -13052,8 +13052,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -13076,8 +13076,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -13148,11 +13148,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -13164,11 +13164,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -13220,35 +13220,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -13284,7 +13284,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13308,7 +13308,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13316,7 +13316,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13324,7 +13324,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13332,7 +13332,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13340,7 +13340,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -13516,7 +13516,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -13628,8 +13628,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -13660,7 +13660,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": null,
@@ -13671,8 +13671,8 @@
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -13780,8 +13780,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -13948,11 +13948,11 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 1,
-     "value_name": null,
-     "value_source": null
+     "value_name": "HLG",
+     "value_source": "inferred"
     },
     {
      "id": 200,
@@ -13972,8 +13972,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -14044,11 +14044,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -14060,11 +14060,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -14116,35 +14116,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -14180,7 +14180,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -14204,7 +14204,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -14212,7 +14212,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -14220,7 +14220,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 1,
      "value_name": null,
@@ -14228,7 +14228,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -14236,7 +14236,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -14412,7 +14412,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 9,
      "value_name": null,
@@ -14524,8 +14524,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -14556,7 +14556,7 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 2,
      "value_name": "5500K",
@@ -14676,8 +14676,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -14844,8 +14844,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -14868,8 +14868,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -14940,11 +14940,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -14956,11 +14956,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -15012,35 +15012,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -15076,7 +15076,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15100,7 +15100,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15108,7 +15108,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15116,7 +15116,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15124,7 +15124,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15132,7 +15132,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15309,7 +15309,7 @@
     },
     {
      "id": 13,
-     "name": "iso_max?",
+     "name": "iso",
      "name_source": "inferred",
      "value": 2,
      "value_name": null,
@@ -15421,8 +15421,8 @@
     },
     {
      "id": 105,
-     "name": null,
-     "name_source": null,
+     "name": "capture_delay?",
+     "name_source": "inferred",
      "value": 1,
      "value_name": null,
      "value_source": null
@@ -15453,19 +15453,19 @@
     },
     {
      "id": 115,
-     "name": "white_balance?",
+     "name": "white_balance",
      "name_source": "inferred",
      "value": 10,
-     "value_name": null,
-     "value_source": null
+     "value_name": "3200K",
+     "value_source": "inferred"
     },
     {
      "id": 116,
      "name": "color_profile",
      "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Natural",
+     "value_source": "inferred"
     },
     {
      "id": 117,
@@ -15573,8 +15573,8 @@
     },
     {
      "id": 139,
-     "name": null,
-     "name_source": null,
+     "name": "raw_audio",
+     "name_source": "inferred",
      "value": 3,
      "value_name": "OFF",
      "value_source": "camera"
@@ -15741,8 +15741,8 @@
     },
     {
      "id": 199,
-     "name": null,
-     "name_source": null,
+     "name": "hdr_video",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
@@ -15765,8 +15765,8 @@
     },
     {
      "id": 203,
-     "name": null,
-     "name_source": null,
+     "name": "audio_tuning",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "STANDARD",
      "value_source": "camera"
@@ -15837,11 +15837,11 @@
     },
     {
      "id": 214,
-     "name": null,
-     "name_source": null,
+     "name": "audio_mode",
+     "name_source": "inferred",
      "value": 2,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Auto",
+     "value_source": "inferred"
     },
     {
      "id": 216,
@@ -15853,11 +15853,11 @@
     },
     {
      "id": 218,
-     "name": null,
-     "name_source": null,
+     "name": "motion_blur",
+     "name_source": "inferred",
      "value": 0,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Adaptive",
+     "value_source": "inferred"
     },
     {
      "id": 221,
@@ -15909,35 +15909,35 @@
     },
     {
      "id": 256,
-     "name": null,
-     "name_source": null,
+     "name": "image_tuning",
+     "name_source": "inferred",
      "value": 3,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Balanced",
+     "value_source": "inferred"
     },
     {
      "id": 257,
-     "name": null,
-     "name_source": null,
+     "name": "gfre?",
+     "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
      "value_source": "camera"
     },
     {
      "id": 258,
-     "name": null,
-     "name_source": null,
+     "name": "exposure_mode",
+     "name_source": "inferred",
      "value": 1,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Manual",
+     "value_source": "inferred"
     },
     {
      "id": 259,
-     "name": null,
-     "name_source": null,
+     "name": "iso_mode",
+     "name_source": "inferred",
      "value": 1,
-     "value_name": null,
-     "value_source": null
+     "value_name": "Manual",
+     "value_source": "inferred"
     },
     {
      "id": 260,
@@ -15973,7 +15973,7 @@
     },
     {
      "id": 264,
-     "name": "lock_white_balance?",
+     "name": "lock_white_balance",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -15997,7 +15997,7 @@
     },
     {
      "id": 267,
-     "name": "lock_iso_max?",
+     "name": "lock_iso",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -16005,7 +16005,7 @@
     },
     {
      "id": 268,
-     "name": "lock_218",
+     "name": "lock_motion_blur",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -16013,7 +16013,7 @@
     },
     {
      "id": 269,
-     "name": "lock_199",
+     "name": "lock_hdr_video",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -16021,7 +16021,7 @@
     },
     {
      "id": 270,
-     "name": "lock_214",
+     "name": "lock_audio_mode",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",
@@ -16029,7 +16029,7 @@
     },
     {
      "id": 271,
-     "name": "lock_203",
+     "name": "lock_audio_tuning",
      "name_source": "inferred",
      "value": 0,
      "value_name": "OFF",

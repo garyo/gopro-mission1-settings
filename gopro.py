@@ -3,6 +3,7 @@
 import json
 import os
 import re
+import struct
 import subprocess
 import sys
 import threading
@@ -84,13 +85,14 @@ class Camera:
     def __init__(self, ip: str | None = None) -> None:
         self.base = f"http://{ip or find_camera_ip()}:8080"
 
-    def get_raw(self, path: str, **params: int | str) -> bytes:
-        query = f"?{urllib.parse.urlencode(params)}" if params else ""
-        with urllib.request.urlopen(f"{self.base}{path}{query}", timeout=10) as r:
+    def get_raw(self, endpoint: str, /, **params: int | str) -> bytes:
+        # The camera wants media paths like 100GOPRO/GX010650.MP4 with the slash unencoded.
+        query = "?" + urllib.parse.urlencode(params, safe="/") if params else ""
+        with urllib.request.urlopen(f"{self.base}{endpoint}{query}", timeout=10) as r:
             return r.read()
 
-    def get(self, path: str, **params: int | str) -> dict:
-        return json.loads(self.get_raw(path, **params))
+    def get(self, endpoint: str, /, **params: int | str) -> dict:
+        return json.loads(self.get_raw(endpoint, **params))
 
     def info(self) -> dict:
         return self.get("/gopro/camera/info")
@@ -116,6 +118,63 @@ class Camera:
             return False
         time.sleep(SETTLE_SECONDS)
         return True
+
+    def shutter(self, on: bool, attempts: int = 5) -> None:
+        """Start or stop recording, retrying while the camera reports it isn't ready (HTTP 500)."""
+        for attempt in range(attempts):
+            try:
+                self.get(f"/gopro/camera/shutter/{'start' if on else 'stop'}")
+                return
+            except urllib.error.HTTPError as e:
+                if e.code != 500 or attempt == attempts - 1:
+                    raise
+                time.sleep(1)
+
+    def wait_until_idle(self, timeout: float = 60.0) -> None:
+        """Wait until the camera is neither busy (status 8) nor encoding (status 10)."""
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            status = self.state()["status"]
+            if not status["8"] and not status["10"]:
+                return
+            time.sleep(0.5)
+        raise TimeoutError("camera still busy")
+
+    def media_files(self) -> set[str]:
+        """Every file on the card, as folder/name."""
+        media = self.get("/gopro/media/list")["media"]
+        return {f"{d['d']}/{f['n']}" for d in media for f in d["fs"]}
+
+    def last_captured(self) -> str:
+        m = self.get("/gopro/media/last_captured")
+        return f"{m['folder']}/{m['file']}"
+
+    def delete_file(self, media_path: str) -> None:
+        self.get("/gopro/media/delete/file", path=media_path)
+
+    def read_range(self, media_path: str, start: int, length: int) -> tuple[bytes, int]:
+        """Bytes [start, start+length) of a file on the card, and the file's total size."""
+        req = urllib.request.Request(
+            f"{self.base}/videos/DCIM/{media_path}",
+            headers={"Range": f"bytes={start}-{start + length - 1}"},
+        )
+        with urllib.request.urlopen(req, timeout=30) as r:
+            total = int(r.headers["Content-Range"].rsplit("/", 1)[1])
+            return r.read(), total
+
+    def read_moov(self, media_path: str) -> bytes:
+        """The payload of an MP4's top-level moov box, read without downloading the video."""
+        p, total = 0, None
+        while total is None or p < total:
+            head, total = self.read_range(media_path, p, 16)
+            size, kind = struct.unpack(">I4s", head[:8])
+            header = 8
+            if size == 1:
+                size, header = struct.unpack(">Q", head[8:16])[0], 16
+            if kind == b"moov":
+                return self.read_range(media_path, p + header, size - header)[0]
+            p += size
+        raise ValueError(f"no moov box in {media_path}")
 
     def preset_ids(self) -> list[int]:
         presets = self.get("/gopro/camera/presets/get")

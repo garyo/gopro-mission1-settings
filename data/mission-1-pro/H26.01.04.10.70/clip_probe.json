@@ -1,0 +1,840 @@
+{
+ "baseline": {
+  "keys": {
+   "VERS": [
+    8,
+    2,
+    4
+   ],
+   "FMWR": "H26.01.04.10.70",
+   "LINF": "LEN1234567891011",
+   "MINF": "MISSION 1 PRO",
+   "CPIN": 1,
+   "CMOD": 12,
+   "MTYP": 0,
+   "OREN": "U",
+   "ZOOM": 1.0,
+   "SMTR": "N",
+   "PTWB": "5500K",
+   "PTSH": "LOW",
+   "PTCL": "GPLOG2",
+   "PIMX": 1600,
+   "PIMN": 25,
+   "PTEV": "0.0",
+   "RATE": "OFF",
+   "SROT": 11.505,
+   "EISE": "Y",
+   "EISA": "HS EIS",
+   "HCTL": "Off",
+   "AUPT": "N",
+   "APTO": "OFF",
+   "AUDO": "AUTO",
+   "AUBT": "N",
+   "AUDT": "STANDARD",
+   "PRJT": "GPRO",
+   "LMOD": "NONE",
+   "HDRT": "OFF",
+   "PRNA": 94,
+   "PRNU": 30,
+   "SCAP": "N",
+   "DUST": "NO_LIMIT",
+   "VRES": [
+    4000,
+    3000
+   ],
+   "VFPS": [
+    30000,
+    1001
+   ],
+   "HSGT": "OFF",
+   "BITR": "MAX",
+   "MMOD": "FRONT",
+   "PWPR": "PERFORMANCE",
+   "ORDP": "Y",
+   "CLDP": "Y",
+   "PIMD": "RANGE",
+   "DNSC": "LOW",
+   "MBLR": "ADAPTIVE",
+   "EXMD": "AUTO",
+   "IMGT": "BALANCED",
+   "GFRE": "N",
+   "ABSC": 0.0,
+   "XFOV": 100.0,
+   "YFOV": 83.5622,
+   "ZFOV": 112.221,
+   "VFOV": "L",
+   "MFOV": 10,
+   "MXCF": "x1",
+   "MAPX": 1.0,
+   "MYCF": "y1",
+   "MAPY": 1.0,
+   "PYCF": "r0",
+   "POLY": [
+    0.0,
+    2.9095,
+    0.2262,
+    -12.2603,
+    25.9015,
+    -26.1013,
+    13.3198,
+    -2.7558
+   ],
+   "ZMPL": 0.5119,
+   "ARUW": 1.3333,
+   "ARWA": 1.3333,
+   "CROP": 0.0
+  },
+  "noisy": []
+ },
+ "13": {
+  "0": {
+   "accepted": false
+  },
+  "3": {
+   "accepted": false
+  },
+  "4": {
+   "accepted": false
+  },
+  "7": {
+   "accepted": false
+  },
+  "9": {
+   "accepted": false
+  },
+  "101": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PIMX": [
+     1600,
+     6400
+    ]
+   }
+  },
+  "104": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PIMX": [
+     1600,
+     800
+    ]
+   }
+  },
+  "106": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PIMX": [
+     1600,
+     200
+    ]
+   }
+  }
+ },
+ "115": {
+  "3": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "6500K"
+    ]
+   }
+  },
+  "7": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "6000K"
+    ]
+   }
+  },
+  "12": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "5000K"
+    ]
+   }
+  },
+  "11": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "4500K"
+    ]
+   }
+  },
+  "4": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "NATIVE"
+    ]
+   }
+  },
+  "5": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "4000K"
+    ]
+   }
+  },
+  "10": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "3200K"
+    ]
+   }
+  },
+  "9": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTWB": [
+     "5500K",
+     "2800K"
+    ]
+   }
+  }
+ },
+ "116": {
+  "102": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "CINEMATIC"
+    ]
+   }
+  },
+  "2": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "NATURAL"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "FLAT"
+    ]
+   }
+  },
+  "100": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "VIBRANT"
+    ]
+   }
+  }
+ },
+ "117": {
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTSH": [
+     "LOW",
+     "HIGH"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTSH": [
+     "LOW",
+     "MED"
+    ]
+   }
+  }
+ },
+ "118": {
+  "8": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "-2.0"
+    ]
+   }
+  },
+  "7": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "-1.5"
+    ]
+   }
+  },
+  "6": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "-1.0"
+    ]
+   }
+  },
+  "5": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "-0.5"
+    ]
+   }
+  },
+  "3": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "+0.5"
+    ]
+   }
+  },
+  "2": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "+1.0"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "+1.5"
+    ]
+   }
+  },
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "PTEV": [
+     "0.0",
+     "+2.0"
+    ]
+   }
+  }
+ },
+ "198": {
+  "2": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "DNSC": [
+     "LOW",
+     "HIGH"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "DNSC": [
+     "LOW",
+     "MEDIUM"
+    ]
+   }
+  }
+ },
+ "199": {
+  "1": {
+   "accepted": true,
+   "settings": {
+    "116": [
+     101,
+     2
+    ]
+   },
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "NATURAL"
+    ],
+    "HDRT": [
+     "OFF",
+     "DCG_HLG"
+    ]
+   }
+  }
+ },
+ "218": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "MBLR": [
+     "ADAPTIVE",
+     "HIGH"
+    ]
+   }
+  },
+  "103": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "MBLR": [
+     "ADAPTIVE",
+     "MEDIUM"
+    ]
+   }
+  },
+  "102": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "MBLR": [
+     "ADAPTIVE",
+     "LOW"
+    ]
+   }
+  },
+  "105": {
+   "accepted": false
+  },
+  "101": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "MBLR": [
+     "ADAPTIVE",
+     "REDUCTION"
+    ]
+   }
+  }
+ },
+ "258": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "EXMD": [
+     "AUTO",
+     "MANUAL"
+    ],
+    "EXMN": [
+     null,
+     0.0333
+    ],
+    "EXMX": [
+     null,
+     0.0333
+    ]
+   }
+  },
+  "2": {
+   "accepted": true,
+   "settings": {
+    "145": [
+     5,
+     102
+    ]
+   },
+   "keys": {
+    "EXMD": [
+     "AUTO",
+     "RANGE"
+    ],
+    "EXMN": [
+     null,
+     0.0001
+    ],
+    "EXMX": [
+     null,
+     0.0083
+    ]
+   }
+  }
+ },
+ "259": {
+  "0": {
+   "accepted": true,
+   "settings": {
+    "13": [
+     103,
+     9
+    ]
+   },
+   "keys": {
+    "PIMD": [
+     "RANGE",
+     "AUTO"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {
+    "13": [
+     103,
+     8
+    ]
+   },
+   "keys": {
+    "PIMX": [
+     1600,
+     100
+    ],
+    "PIMN": [
+     25,
+     100
+    ],
+    "PIMD": [
+     "RANGE",
+     "MANUAL"
+    ]
+   }
+  }
+ },
+ "182": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "BITR": [
+     "MAX",
+     "HIGH"
+    ]
+   }
+  },
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "BITR": [
+     "MAX",
+     "STANDARD"
+    ]
+   }
+  }
+ },
+ "183": {
+  "0": {
+   "accepted": true,
+   "settings": {
+    "116": [
+     101,
+     2
+    ],
+    "182": [
+     2,
+     1
+    ]
+   },
+   "keys": {
+    "PTCL": [
+     "GPLOG2",
+     "NATURAL"
+    ],
+    "BITR": [
+     "MAX",
+     "HIGH"
+    ]
+   }
+  }
+ },
+ "135": {
+  "4": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "EISA": [
+     "HS EIS",
+     "HS AutoBoost"
+    ],
+    "ABSC": [
+     0.0,
+     1.0
+    ],
+    "XFOV": [
+     100.0,
+     94.5876
+    ],
+    "YFOV": [
+     83.5622,
+     78.16
+    ],
+    "ZFOV": [
+     112.221,
+     107.0975
+    ],
+    "ZMPL": [
+     0.5119,
+     0.4654
+    ]
+   }
+  },
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "EISE": [
+     "Y",
+     "N"
+    ],
+    "EISA": [
+     "HS EIS",
+     "N/A"
+    ]
+   }
+  }
+ },
+ "145": {
+  "56": {
+   "accepted": false
+  },
+  "34": {
+   "accepted": false
+  },
+  "40": {
+   "accepted": false
+  },
+  "21": {
+   "accepted": false
+  },
+  "45": {
+   "accepted": false
+  },
+  "8": {
+   "accepted": false
+  },
+  "102": {
+   "accepted": false
+  },
+  "110": {
+   "accepted": false
+  }
+ },
+ "147": {
+  "16": {
+   "accepted": false
+  },
+  "13": {
+   "accepted": false
+  },
+  "12": {
+   "accepted": false
+  },
+  "8": {
+   "accepted": false
+  },
+  "4": {
+   "accepted": false
+  },
+  "5": {
+   "accepted": false
+  },
+  "2": {
+   "accepted": false
+  },
+  "1": {
+   "accepted": false
+  }
+ },
+ "200": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {}
+  },
+  "2": {
+   "accepted": true,
+   "settings": {},
+   "keys": {}
+  },
+  "3": {
+   "accepted": true,
+   "settings": {},
+   "keys": {}
+  },
+  "4": {
+   "accepted": true,
+   "settings": {},
+   "keys": {}
+  }
+ },
+ "257": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "GFRE": [
+     "N",
+     "Y"
+    ],
+    "XFOV": [
+     100.0,
+     80.0007
+    ],
+    "YFOV": [
+     83.5622,
+     64.3366
+    ],
+    "ZFOV": [
+     112.221,
+     92.7563
+    ],
+    "ZMPL": [
+     0.5119,
+     0.3606
+    ]
+   }
+  }
+ },
+ "6": {
+  "0": {
+   "accepted": false
+  },
+  "4": {
+   "accepted": false
+  },
+  "3": {
+   "accepted": false
+  },
+  "2": {
+   "accepted": false
+  }
+ },
+ "203": {
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "AUDT": [
+     "STANDARD",
+     "VOICE"
+    ]
+   }
+  }
+ },
+ "214": {
+  "4": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "AUDO": [
+     "AUTO",
+     "WIND"
+    ]
+   }
+  },
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "AUDO": [
+     "AUTO",
+     "STEREO"
+    ]
+   }
+  }
+ },
+ "139": {
+  "4": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "AUPT": [
+     "N",
+     "Y"
+    ],
+    "APTO": [
+     "OFF",
+     "32BIT_FLOAT"
+    ]
+   }
+  },
+  "5": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "AUPT": [
+     "N",
+     "Y"
+    ],
+    "APTO": [
+     "OFF",
+     "24BIT_PCM"
+    ]
+   }
+  }
+ },
+ "256": {
+  "0": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "IMGT": [
+     "BALANCED",
+     "UNDERWATER"
+    ]
+   }
+  },
+  "1": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "IMGT": [
+     "BALANCED",
+     "FACE"
+    ]
+   }
+  },
+  "2": {
+   "accepted": true,
+   "settings": {},
+   "keys": {
+    "IMGT": [
+     "BALANCED",
+     "SPORT"
+    ]
+   }
+  }
+ }
+}

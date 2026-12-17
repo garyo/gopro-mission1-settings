@@ -3,7 +3,8 @@
 Unofficial notes and tools for controlling a **GoPro Mission 1 Pro** over USB with the
 [Open GoPro](https://gopro.github.io/OpenGoPro/) HTTP API, and for working out what its
 settings are. GoPro's published spec and SDK name only 28 of the 110 settings this camera
-reports; this repository names 36 more and records the evidence for each.
+reports; this repository names 46 more, most with every value, and records the evidence
+for each.
 
 Tested with firmware `H26.01.04.10.70` (GoPro Labs). Other firmware or models may differ:
 dumps from other cameras are welcome (see [Contributing](#contributing)).
@@ -80,14 +81,15 @@ Notable results:
 | 260–271 | Lock flags, one per image/audio setting | `filters`: each, when 1, locks one setting (below) |
 | 112 | Exposure region | changing it moves the `exposure_select_x/y` statuses |
 | 111 | Lapse speed | every value is blacklisted in all modes except Motion |
-| 13, 115–118, 198 | Image settings: ISO max?, white balance?, color profile, sharpness, EV, noise reduction? | values match the settings a recorded clip reports (below) |
+| 13, 115–118, 198, 199, 218, 256, 258, 259 | The Image (Protune) menu: ISO, white balance, color profile, sharpness, EV, noise reduction?, HDR video, motion blur, image tuning, exposure mode, ISO mode | each value recorded in a test clip (below) |
+| 139, 203, 214 | Audio: raw audio, audio tuning, audio mode | each value recorded in a test clip |
 | 276–281, 288–290 | Per-audio-track settings, three of each | locked according to statuses 124–126 (`audio_track_primary/secondary/tertiary`) |
 
 Lock flags and the setting each locks:
 
 | Flag | 260 | 261 | 262 | 263 | 264 | 265 | 266 | 267 | 268 | 269 | 270 | 271 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Locks | 183 bit depth | 182 bit rate | 118 EV | 116 color | 115 white balance? | 117 sharpness | 198 noise reduction? | 13 ISO max? | 218 | 199 | 214 | 203 |
+| Locks | 183 bit depth | 182 bit rate | 118 EV | 116 color | 115 white balance | 117 sharpness | 198 noise reduction? | 13 ISO | 218 motion blur | 199 HDR video | 214 audio mode | 203 audio tuning |
 
 Setting any of these on one preset changed it on most presets and reset the locked
 settings to their defaults.
@@ -98,33 +100,44 @@ Other structure:
   154↔210, 221↔208, 222↔212, 226↔211. Changing one changes its partner.
 - #47 and #64 (Live Stream resolution) change together.
 - Low Light mode blacklists every value of #198 and #266, so the camera sets them itself.
-- The camera shut down while #256 (first item in the Image menu) was being changed. This
-  may have been the auto power-off (see keep-alive above) rather than #256; `probe.py`
-  skips it either way.
+- Turning on HDR video (#199) forces the color profile to Natural; 8-bit (#183) does too,
+  so Log needs 10-bit.
+- The shutter (#145) can only be set when exposure mode (#258) is Manual or Range.
 
 ### What a recorded clip says
 
 A clip's MP4 header holds a GPMF "Global Settings" block with the capture settings as
-plain-text values. Recording one clip in a known preset and matching these against the
-preset's settings named several Image-menu settings:
+plain-text values (`gpmf.py` reads it). `clip_probe.py` set each value of each Image and
+Audio setting in turn, recorded a 1.5-second clip, and compared its header with a
+baseline clip ([clip_probe.json](data/mission-1-pro/H26.01.04.10.70/clip_probe.json)):
 
-| Clip key | Value in the test clip | Setting and its value in the preset |
+| Setting | Clip key | Values |
 |---|---|---|
-| `PTCL` | `GPLOG2` | #116 color profile = 101 |
-| `PTWB` | `5500K` | #115 white balance? = 2 |
-| `PTSH` | `LOW` | #117 sharpness = 2 (camera string "LOW") |
-| `PTEV` | `0.0` | #118 EV compensation = 4 (middle of 9 steps) |
-| `PIMX`, `PIMN`, `PIMD` | `1600`, `25`, `RANGE` | #13 ISO max? = 103 |
-| `DNSC` | `LOW` | #198 noise reduction? = 0 (camera string "LOW") |
-| `BITR` | `MAX` | #182 video bit rate = MAX |
-| `VFOV` | `L` | #121 video lens = LINEAR |
-| `EISE`, `EISA` | `Y`, `HS EIS` | #135 HyperSmooth = LOW |
-| `DUST` | `NO_LIMIT` | #156 video duration = NO_LIMIT |
+| #116 color profile | `PTCL` | 1 Flat, 2 Natural, 100 Vibrant, 101 GP-Log2, 102 Cinematic |
+| #118 EV compensation | `PTEV` | 0 +2.0 ... 4 0.0 ... 8 −2.0, in half stops |
+| #115 white balance | `PTWB` | 2 5500K, 3 6500K, 4 Native, 5 4000K, 7 6000K, 9 2800K, 10 3200K, 11 4500K, 12 5000K |
+| #13 ISO | `PIMX`, `PIMN` | maximum in Range mode: 101 6400, 103 1600, 104 800, 106 200; a fixed ISO in Manual mode (8 = 100) |
+| #259 ISO mode | `PIMD` | 0 Auto, 1 Manual, 2 Range |
+| #258 exposure mode | `EXMD`, `EXMN`, `EXMX` | 0 Auto, 1 Manual, 2 Range (with shutter limits) |
+| #117 sharpness | `PTSH` | 0 High, 1 Medium, 2 Low |
+| #198 noise reduction? | `DNSC` | 0 Low, 1 Medium, 2 High |
+| #218 motion blur | `MBLR` | 0 Adaptive, 1 High, 101 Reduction, 102 Low, 103 Medium |
+| #199 HDR video | `HDRT` | 1 records DCG HLG |
+| #256 image tuning | `IMGT` | 0 Underwater, 1 Face, 2 Sport, 3 Balanced |
+| #182 video bit rate | `BITR` | 0 Standard, 1 High, 2 Max |
+| #135 HyperSmooth | `EISE`, `EISA` | 0 off, 1 on, 4 AutoBoost (which also narrows the field of view) |
+| #257 ? | `GFRE` | 1 sets GFRE and narrows the field of view from about 100° to 80° |
+| #139 raw audio | `AUPT`, `APTO` | 3 Off, 4 32-bit float, 5 24-bit PCM |
+| #214 audio mode | `AUDO` | 0 Stereo, 2 Auto, 4 Wind |
+| #203 audio tuning | `AUDT` | 0 Standard, 1 Voice |
 
-Other keys whose settings aren't identified yet: `IMGT` (`BALANCED`), `MBLR` (`ADAPTIVE`),
-`EXMD` (`AUTO`), `PWPR` (`PERFORMANCE`), `HDRT`, `HSGT`, `LMOD`, `MMOD`, `AUDO`, `AUDT`,
-`AUPT`, `APTO`, `AUBT`. Each test clip recorded with a different value of an unknown
-setting can pin down one more.
+Also in the header: lens (`VFOV`, plus the lens's field of view and distortion polynomial),
+resolution and frame rate, duration limit (`DUST`), and keys not yet tied to a setting
+(`PWPR`, `HSGT`, `LMOD`, `MMOD`, `AUBT`).
+
+`clip_probe.py` lessons: #105 at value 2 delays the start of recording (capture delay?), so
+a stop sent right after starting is ignored and the camera keeps recording; the script now
+repeats the stop. Some text values are padded with stray bytes after their terminating null.
 
 **Log footage is tagged as Rec.709.** In the clip above, recorded in GP-Log2, the HEVC
 stream's own color metadata (VUI) says BT.709 primaries, transfer and matrix, full range;
@@ -133,9 +146,8 @@ DaVinci Resolve 21 set the clip's input color space to "Rec.709 (Scene)". Resolv
 "GoPro GP-Log2" input color space; set it by hand (or as the project default for an
 all-Log project).
 
-Still unknown: 46 settings, including several in the Image menu (#199, #218, #256, #258,
-#259). If you know what one is, please open an issue or a pull request against
-`inferred_names.json`.
+Still unknown: 36 settings, mostly in the Dashboard, Displays and photo modes. If you know
+what one is, please open an issue or a pull request against `inferred_names.json`.
 
 ## Tools
 
@@ -148,9 +160,11 @@ on their own, or set `GOPRO_IP`.
 | `capture_presets.py [OUT.json]` | Saves every preset's full settings (default: `presets_full.json` in the data directory). Switches presets, then switches back. |
 | `restore_presets.py SNAPSHOT.json [PRESET_ID ...]` | Puts presets back to a snapshot. |
 | `probe.py` | Tries the options of settings the spec doesn't name, on the built-in VIDEO preset. Snapshots every preset first and reports any preset that changed. |
+| `clip_probe.py PRESET_ID` | For each Image and Audio setting value, records a short clip on the given preset, reads the settings in its header, and deletes it (only clips it recorded). Restores every preset afterwards. |
+| `gpmf.py` | Reads the settings block from a clip's MP4 header. |
 | `gopro.py` | The small HTTP client they share. |
 
-`probe.py` changes camera settings. Some changes are camera-wide or can't be undone through
+`probe.py` and `clip_probe.py` change camera settings. Some changes are camera-wide or can't be undone through
 the API (values the current mode blacklists), so only run it on a camera whose presets you
 can recreate, for example from GoPro Labs QR codes.
 

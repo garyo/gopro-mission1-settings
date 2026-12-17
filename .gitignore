@@ -5,3 +5,5 @@ private/
 __pycache__/
 .ruff_cache/
 .DS_Store
+# Working preset snapshots taken by probe.py and clip_probe.py
+presets_before_*.json
