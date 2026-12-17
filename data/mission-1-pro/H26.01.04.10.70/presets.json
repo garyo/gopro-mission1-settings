@@ -1,0 +1,481 @@
+{
+ "presetGroupArray": [
+  {
+   "id": "PRESET_GROUP_ID_VIDEO",
+   "presetArray": [
+    {
+     "id": 720896,
+     "mode": "FLAT_MODE_VIDEO_NIGHT",
+     "titleId": "PRESET_TITLE_LOW_LIGHT",
+     "userDefined": false,
+     "icon": "PRESET_ICON_LOW_LIGHT",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 8,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 1966080,
+     "mode": "FLAT_MODE_VIDEO_NIGHT",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_OUTDOOR",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 8,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom Low Light",
+     "isVisible": true
+    },
+    {
+     "id": 262144,
+     "mode": "FLAT_MODE_SLOMO",
+     "titleId": "PRESET_TITLE_SLOMO",
+     "userDefined": false,
+     "icon": "PRESET_ICON_SLOMO",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 327680,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_SPORT_POV",
+     "userDefined": false,
+     "icon": "PRESET_ICON_SPORT_POV_2",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 8,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 3,
+       "isCaption": true
+      }
+     ],
+     "isModified": true,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 0,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_VIDEO",
+     "userDefined": false,
+     "icon": "PRESET_ICON_VIDEO",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 8,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 4,
+       "isCaption": true
+      }
+     ],
+     "isModified": true,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 1900544,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_MOTOR",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 0,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 44,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 0,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom SloMo 240",
+     "isVisible": true
+    },
+    {
+     "id": 1638400,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_WATER",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 0,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 112,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 5,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom DIVE WBLK",
+     "isVisible": true
+    },
+    {
+     "id": 1703936,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_TRAIL",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 0,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 112,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 8,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 4,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom Outdoor Log",
+     "isVisible": true
+    },
+    {
+     "id": 1769472,
+     "mode": "FLAT_MODE_VIDEO",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_ACTION",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 0,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 112,
+       "isCaption": true
+      },
+      {
+       "id": 3,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom Action Log",
+     "isVisible": true
+    },
+    {
+     "id": 65536,
+     "mode": "FLAT_MODE_PHOTO_SINGLE",
+     "titleId": "PRESET_TITLE_PHOTO",
+     "userDefined": false,
+     "icon": "PRESET_ICON_PHOTO_3",
+     "settingArray": [
+      {
+       "id": 272,
+       "value": 17,
+       "isCaption": true
+      },
+      {
+       "id": 125,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 122,
+       "value": 101,
+       "isCaption": true
+      }
+     ],
+     "isModified": true,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 131072,
+     "mode": "FLAT_MODE_TIME_WARP_VIDEO",
+     "titleId": "PRESET_TITLE_LAPSE",
+     "userDefined": false,
+     "icon": "PRESET_ICON_LAPSE",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 111,
+       "value": 10,
+       "isCaption": true
+      }
+     ],
+     "isModified": true,
+     "customName": "",
+     "isVisible": true
+    },
+    {
+     "id": 1835008,
+     "mode": "FLAT_MODE_TIME_WARP_VIDEO",
+     "titleId": "PRESET_TITLE_USER_DEFINED_CUSTOM_NAME",
+     "userDefined": true,
+     "icon": "PRESET_ICON_TRIPOD",
+     "settingArray": [
+      {
+       "id": 108,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 31,
+       "isCaption": true
+      },
+      {
+       "id": 111,
+       "value": 10,
+       "isCaption": true
+      }
+     ],
+     "isModified": false,
+     "customName": "Custom Timelapse",
+     "isVisible": true
+    },
+    {
+     "id": 196608,
+     "mode": "FLAT_MODE_VIDEO_STAR_TRAIL",
+     "titleId": "PRESET_TITLE_NIGHT_EFFECTS",
+     "userDefined": false,
+     "icon": "PRESET_ICON_NIGHT_EFFECTS",
+     "settingArray": [
+      {
+       "id": 239,
+       "value": 29,
+       "isCaption": true
+      },
+      {
+       "id": 192,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 2,
+       "value": 1,
+       "isCaption": true
+      },
+      {
+       "id": 121,
+       "value": 0,
+       "isCaption": true
+      }
+     ],
+     "isModified": true,
+     "customName": "",
+     "isVisible": true
+    }
+   ],
+   "canAddPreset": true,
+   "modeArray": [
+    "FLAT_MODE_VIDEO",
+    "FLAT_MODE_SLOMO",
+    "FLAT_MODE_LOOPING",
+    "FLAT_MODE_VIDEO_BURST_SLOMO",
+    "FLAT_MODE_PHOTO_SINGLE",
+    "FLAT_MODE_PHOTO",
+    "FLAT_MODE_PHOTO_BURST",
+    "FLAT_MODE_TIME_WARP_VIDEO",
+    "FLAT_MODE_VIDEO_STAR_TRAIL",
+    "FLAT_MODE_VIDEO_LIGHT_PAINTING",
+    "FLAT_MODE_VIDEO_LIGHT_TRAIL",
+    "FLAT_MODE_TIME_LAPSE_VIDEO",
+    "FLAT_MODE_TIME_LAPSE_PHOTO",
+    "FLAT_MODE_NIGHT_LAPSE_VIDEO",
+    "FLAT_MODE_NIGHT_LAPSE_PHOTO",
+    "FLAT_MODE_VIDEO_NIGHT"
+   ]
+  }
+ ],
+ "customIconIds": [
+  {
+   "start": 18,
+   "length": 8
+  },
+  {
+   "start": 28,
+   "length": 5
+  },
+  {
+   "start": 34,
+   "length": 7
+  },
+  {
+   "start": 42,
+   "length": 2
+  },
+  {
+   "start": 45,
+   "length": 4
+  },
+  {
+   "start": 50,
+   "length": 1
+  }
+ ],
+ "customTitleIds": [
+  {
+   "start": 18,
+   "length": 8
+  },
+  {
+   "start": 28,
+   "length": 5
+  },
+  {
+   "start": 34,
+   "length": 7
+  },
+  {
+   "start": 42,
+   "length": 2
+  },
+  {
+   "start": 45,
+   "length": 4
+  },
+  {
+   "start": 50,
+   "length": 1
+  }
+ ]
+}

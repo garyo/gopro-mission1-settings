@@ -1,0 +1,7 @@
+# Unredacted dumps and preset backups
+private/
+# Personal text to scrub from dumps
+*.local.json
+__pycache__/
+.ruff_cache/
+.DS_Store
